@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-032543-E447-UnlistedModuliHaveEventualPrimeFactorCongruenceBias",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For a modulus and cutoff as in the assumptions, define\n\n$$C_m(x)=\\#\\{n\\in\\mathbb Z_{>0}: n\\le x,\\ m\\mid(n-\\Omega(n))\\}.$$\n\nAmong moduli $m\\ge 2$, consider those left after the parity case $m=2$, the cases $m=3,4,\\ldots,18,20$ in Conjecture One dot Two and the case $m=19$ in Remark One dot Seven. These are the integers $m\\ge 21$. Does every such modulus admit a threshold, which may depend on the modulus, such that at every real cutoff at or above the threshold the count strictly exceeds the cutoff divided by the modulus?\n\n$$\\forall m\\in\\mathbb N,\\quad m\\ge 21\\ \\Longrightarrow\\ \\exists T\\in\\mathbb R\\ \\forall x\\in\\mathbb R,\\quad x\\ge T\\ \\Longrightarrow\\ C_m(x)>\\frac{x}{m}.$$",
+          "title": "Sun’s question on an eventual counting bias for unlisted moduli",
+          "value": "Eventual strict excess is the assertion that the count in the zero residue class stays above its equal-share benchmark for every sufficiently large real cutoff."
+        },
+        "zh": {
+          "statement": "对满足上述条件的模数和截点，定义\n\n$$C_m(x)=\\#\\{n\\in\\mathbb Z_{>0}: n\\le x,\\ m\\mid(n-\\Omega(n))\\}.$$\n\n原文先讨论奇偶情形 $m=2$，猜想一点二列出 $m=3,4,\\ldots,18,20$，备注一点七讨论 $m=19$。在 $m\\ge 2$ 中，其余模数即整数 $m\\ge 21$。问每个这样的模数是否都有一个可随模数而定的阈值，使得从该阈值起，计数始终严格大于截点除以模数？\n\n$$\\forall m\\in\\mathbb N,\\quad m\\ge 21\\ \\Longrightarrow\\ \\exists T\\in\\mathbb R\\ \\forall x\\in\\mathbb R,\\quad x\\ge T\\ \\Longrightarrow\\ C_m(x)>\\frac{x}{m}.$$",
+          "title": "孙智伟关于未单列模数的最终计数偏差问题",
+          "value": "这个问题考察零剩余类的计数是否从某个实数阈值起始终严格超过等分基准。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Section One, printed page eight, the unnumbered question between Theorem One dot Five and Conjecture One dot Two.",
+        "path": "README.md",
+        "prior_credit": "Sun posed the general inequality and gave computation-based conjectures for selected moduli. The same page records a separate suggestion about sign changes for modulus nineteen. Lemma Two dot One gives Selberg’s estimate for prime-factor counts with multiplicity.",
+        "revision": "865c69b38265e5a2eaaec3b24f1ca2cc68379c95",
+        "sha256": "cdb32da2aeeab9368bf626365d0cab815757bd0d436517ecc34f02d34b96336e"
+      },
+      "state": "preparing",
+      "target_digest": "de6efb2ad27dc561d98ad597d6ee6c00ba75e40779604d9c415569d1697957f2"
+    }
+  }
 }
